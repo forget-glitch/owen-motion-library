@@ -1,0 +1,2661 @@
+[
+  {
+    "id": "intro_kinetic_captions",
+    "name": "Intro / Outro Kinetic Captions",
+    "category": "Intro / Outro",
+    "renderType": "intro",
+    "engineFile": "engine/intro_outro.py + engine/html_motion_renderer.py",
+    "tags": [
+      "kinetic",
+      "captions",
+      "ease-out",
+      "neon",
+      "white-glow",
+      "grotesque"
+    ],
+    "defaultLines": [
+      "TODAY IS A VERY",
+      "SPECIAL DAY FOR ME"
+    ],
+    "spec": {
+      "font": "HelveticaNeue-Medium.otf (scaleX 0.93, weight 700)",
+      "curve": "AE High-Influence Ease-Out (1 - u)^4 over 0.44s, rise 1.95x font height",
+      "whiteGlow": "0 2px 5px rgba(0,0,0,0.70), 0 0 7px rgba(255,255,255,0.75), 0 0 16px rgba(255,255,255,0.42)",
+      "neonKeywords": {
+        "cyan": "#00eeff",
+        "red": "#ff1620",
+        "gold": "#ffce12",
+        "green": "#2aff20",
+        "magenta": "#e41cff"
+      }
+    },
+    "aiPrompt": "Create Owen 50K style word-by-word kinetic captions over a blurred cherry-blossom backdrop with floating petals. Use HelveticaNeue-Medium bold uppercase (scaleX 0.93), luminous white outer glow on normal words and vivid neon glow (cyan, red, gold, green, magenta) on keywords. Animate each word smoothly down-to-up from 1.95x font height below baseline using AE high-influence Ease-Out (1 - u)^4 over 0.44s with 0.19s word stagger and zero stiff scale bounce.",
+    "pythonSnippet": "from engine.intro_outro import render_kinetic_line_html_rgba, KineticLine"
+  },
+  {
+    "id": "text_pjf_61",
+    "name": "I'LL GIVE YOU ALL / TRITIUM",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "pill_box",
+      "shot_61"
+    ],
+    "defaultLines": [
+      "I'LL GIVE YOU ALL",
+      "THE TRITIUM YOU NEED"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "I'LL GIVE YOU ALL",
+          "y": 350,
+          "size": 34,
+          "font_style": "serif",
+          "rgb": [
+            215,
+            255,
+            224
+          ],
+          "tracking": 3,
+          "hollow": true,
+          "stroke_w": 1.6,
+          "t_in": 0.0,
+          "word_span": 0.55
+        },
+        {
+          "text": "THE TRITIUM YOU NEED",
+          "y": 406,
+          "size": 38,
+          "font_style": "serif",
+          "rgb": [
+            105,
+            255,
+            122
+          ],
+          "tracking": 2,
+          "hatch_extrude": true,
+          "t_in": 0.14,
+          "word_span": 0.62
+        }
+      ],
+      "glow": [
+        65,
+        255,
+        95
+      ],
+      "decor": "pill_box",
+      "phase": "full",
+      "radius": 275.0,
+      "exposure": 0.96,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "zoom_push",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'I'LL GIVE YOU ALL / TRITIUM' (shot_61) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='pill_box', glow RGB=[65, 255, 95], radius=275.0, exposure=0.96). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[61]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_64",
+    "name": "where do / YOU WANT HIM",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "curved_dashed_ribbon",
+      "shot_64"
+    ],
+    "defaultLines": [
+      "where do",
+      "YOU WANT HIM"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "where do",
+          "y": 352,
+          "size": 25,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            238,
+            238
+          ],
+          "tracking": 2,
+          "t_in": 0.0,
+          "word_span": 0.3
+        },
+        {
+          "text": "YOU WANT HIM",
+          "y": 398,
+          "size": 46,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            118,
+            118
+          ],
+          "tracking": 4,
+          "t_in": 0.14,
+          "word_span": 0.55
+        }
+      ],
+      "glow": [
+        255,
+        58,
+        58
+      ],
+      "decor": "curved_dashed_ribbon",
+      "phase": "full",
+      "radius": 310.0,
+      "exposure": 1.02,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'where do / YOU WANT HIM' (shot_64) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='curved_dashed_ribbon', glow RGB=[255, 58, 58], radius=310.0, exposure=1.02). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[64]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_65",
+    "name": "he is a ducking / ASEXUAL WEIRDO (YE/YEAH)",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "thin_underline",
+      "shot_65"
+    ],
+    "defaultLines": [
+      "he is a ducking",
+      "ASEXUAL WEIRDO"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "he is a ducking",
+          "y": 358,
+          "size": 26,
+          "font_style": "bold_sans",
+          "rgb": [
+            255,
+            238,
+            222
+          ],
+          "tracking": 2,
+          "t_in": 0.0,
+          "word_span": 0.42
+        },
+        {
+          "text": "ASEXUAL WEIRDO",
+          "y": 394,
+          "size": 32,
+          "font_style": "bold_sans",
+          "rgb": [
+            255,
+            195,
+            148
+          ],
+          "tracking": 4,
+          "hollow": true,
+          "stroke_w": 1.6,
+          "t_in": 0.24,
+          "word_span": 0.44
+        }
+      ],
+      "glow": [
+        255,
+        145,
+        78
+      ],
+      "decor": "thin_underline",
+      "phase": "full",
+      "radius": 265.0,
+      "exposure": 0.94,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": [
+        {
+          "t0": 0.44,
+          "t1": 0.78,
+          "text": "YEAH",
+          "pos": [
+            472,
+            304
+          ],
+          "rgb": [
+            255,
+            210,
+            65
+          ],
+          "size": 17,
+          "arrow_pts": [
+            [
+              404,
+              344
+            ],
+            [
+              420,
+              308
+            ],
+            [
+              452,
+              308
+            ]
+          ]
+        },
+        {
+          "t0": 0.64,
+          "t1": 0.96,
+          "text": "YEAH",
+          "pos": [
+            268,
+            430
+          ],
+          "rgb": [
+            95,
+            255,
+            95
+          ],
+          "size": 17,
+          "arrow_pts": [
+            [
+              360,
+              408
+            ],
+            [
+              348,
+              434
+            ],
+            [
+              294,
+              434
+            ]
+          ]
+        }
+      ],
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'he is a ducking / ASEXUAL WEIRDO (YE/YEAH)' (shot_65) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='thin_underline', glow RGB=[255, 145, 78], radius=265.0, exposure=0.94). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[65]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_66",
+    "name": "he is my ducking / ASEXUAL WEIRDO",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "thin_underline",
+      "shot_66"
+    ],
+    "defaultLines": [
+      "he is my ducking",
+      "ASEXUAL WEIRDO"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "he is my ducking",
+          "y": 358,
+          "size": 26,
+          "font_style": "bold_sans",
+          "rgb": [
+            255,
+            238,
+            222
+          ],
+          "tracking": 2,
+          "t_in": 0.0,
+          "word_span": 0.45,
+          "accent_word": "is",
+          "accent_rgb": [
+            255,
+            72,
+            72
+          ]
+        },
+        {
+          "text": "ASEXUAL WEIRDO",
+          "y": 394,
+          "size": 30,
+          "font_style": "bold_sans",
+          "rgb": [
+            255,
+            185,
+            135
+          ],
+          "tracking": 4,
+          "t_in": 0.34,
+          "word_span": 0.45
+        }
+      ],
+      "glow": [
+        255,
+        145,
+        78
+      ],
+      "decor": "thin_underline",
+      "phase": "full",
+      "radius": 260.0,
+      "exposure": 0.92,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'he is my ducking / ASEXUAL WEIRDO' (shot_66) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='thin_underline', glow RGB=[255, 145, 78], radius=260.0, exposure=0.92). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[66]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_67",
+    "name": "MIGHT WANT TO / LOOK INTO IT",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_67"
+    ],
+    "defaultLines": [
+      "MIGHT WANT TO",
+      "LOOK INTO IT"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "MIGHT WANT TO",
+          "y": 356,
+          "size": 38,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            225,
+            220
+          ],
+          "tracking": 2,
+          "t_in": 0.0,
+          "tilt_in_deg": -32.0
+        },
+        {
+          "text": "LOOK INTO IT",
+          "y": 400,
+          "size": 40,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            155,
+            145
+          ],
+          "tracking": 3,
+          "t_in": 0.06,
+          "tilt_in_deg": -32.0
+        }
+      ],
+      "glow": [
+        255,
+        92,
+        82
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 285.0,
+      "exposure": 1.0,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'MIGHT WANT TO / LOOK INTO IT' (shot_67) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 92, 82], radius=285.0, exposure=1.0). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[67]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_68",
+    "name": "HOW'D YOU SOLVE / ICING PROBLEM",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_68"
+    ],
+    "defaultLines": [
+      "HOW'D YOU SOLVE",
+      "ICING PROBLEM"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "HOW'D YOU SOLVE",
+          "y": 354,
+          "size": 36,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            228,
+            250,
+            255
+          ],
+          "tracking": 4,
+          "t_in": 0.0,
+          "word_span": 0.48
+        },
+        {
+          "text": "ICING PROBLEM",
+          "y": 400,
+          "size": 40,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            155,
+            240,
+            255
+          ],
+          "tracking": 5,
+          "t_in": 0.28,
+          "word_span": 0.46
+        }
+      ],
+      "glow": [
+        68,
+        210,
+        255
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 335.0,
+      "exposure": 1.1,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 2.8,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'HOW'D YOU SOLVE / ICING PROBLEM' (shot_68) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[68, 210, 255], radius=335.0, exposure=1.1). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[68]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_69",
+    "name": "you passed / THEIR TEST",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "flank_bars",
+      "shot_69"
+    ],
+    "defaultLines": [
+      "you passed",
+      "THEIR TEST"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "you passed",
+          "y": 354,
+          "size": 30,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            235,
+            238
+          ],
+          "tracking": 3,
+          "t_in": 0.0,
+          "word_span": 0.35
+        },
+        {
+          "text": "THEIR TEST",
+          "y": 398,
+          "size": 42,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            180,
+            188
+          ],
+          "tracking": 7,
+          "hollow": true,
+          "stroke_w": 1.9,
+          "t_in": 0.24,
+          "word_span": 0.4
+        }
+      ],
+      "glow": [
+        255,
+        102,
+        112
+      ],
+      "decor": "flank_bars",
+      "phase": "full",
+      "radius": 290.0,
+      "exposure": 0.98,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 2.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'you passed / THEIR TEST' (shot_69) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='flank_bars', glow RGB=[255, 102, 112], radius=290.0, exposure=0.98). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[69]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_70",
+    "name": "YOU HAD A GREAT IDEA / TONY, BUT MY SUIT",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_70"
+    ],
+    "defaultLines": [
+      "YOU HAD A GREAT IDEA,",
+      "TONY, BUT MY SUIT"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "YOU HAD A GREAT IDEA,",
+          "y": 344,
+          "size": 28,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            240,
+            238
+          ],
+          "tracking": 2,
+          "t_in": 0.0,
+          "word_span": 0.42
+        },
+        {
+          "text": "TONY, BUT MY SUIT",
+          "y": 400,
+          "size": 66,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            225,
+            222
+          ],
+          "tracking": 4,
+          "t_in": 0.34,
+          "word_span": 0.48,
+          "accent_word": "MY",
+          "accent_rgb": [
+            255,
+            42,
+            48
+          ]
+        }
+      ],
+      "glow": [
+        255,
+        72,
+        68
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 290.0,
+      "exposure": 0.98,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "horizontal_pan_big",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'YOU HAD A GREAT IDEA / TONY, BUT MY SUIT' (shot_70) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 72, 68], radius=290.0, exposure=0.98). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[70]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_71",
+    "name": "SIR, IT APPEARS THAT / THIS SUIT CAN FLY",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_71"
+    ],
+    "defaultLines": [
+      "SIR, IT APPEARS THAT",
+      "THIS SUIT CAN FLY"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "SIR, IT APPEARS THAT",
+          "y": 356,
+          "size": 28,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            244,
+            226
+          ],
+          "tracking": 2,
+          "t_in": 0.0,
+          "word_span": 0.48,
+          "word_dur": 0.26
+        },
+        {
+          "text": "THIS SUIT CAN FLY",
+          "y": 400,
+          "size": 44,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            192,
+            108
+          ],
+          "tracking": 3,
+          "t_in": 0.32,
+          "word_span": 0.56,
+          "word_dur": 0.28
+        }
+      ],
+      "glow": [
+        255,
+        155,
+        65
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 290.0,
+      "exposure": 0.98,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'SIR, IT APPEARS THAT / THIS SUIT CAN FLY' (shot_71) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 155, 65], radius=290.0, exposure=0.98). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[71]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_72",
+    "name": "terrified boy / so the",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "double_bars_wide",
+      "shot_72"
+    ],
+    "defaultLines": [
+      "terrified boy",
+      "so the"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "terrified boy",
+          "y": 352,
+          "size": 44,
+          "font_style": "serif",
+          "rgb": [
+            150,
+            255,
+            155
+          ],
+          "tracking": 1,
+          "t_in": 0.32,
+          "word_span": 0.35
+        },
+        {
+          "text": "so the",
+          "y": 402,
+          "size": 40,
+          "font_style": "serif",
+          "rgb": [
+            135,
+            255,
+            145
+          ],
+          "tracking": 1,
+          "t_in": 0.0,
+          "word_span": 0.28
+        }
+      ],
+      "glow": [
+        58,
+        255,
+        82
+      ],
+      "decor": "double_bars_wide",
+      "phase": "full",
+      "radius": 310.0,
+      "exposure": 1.06,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null,
+      "bar_top_y": 320,
+      "bar_bot_y": 432
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'terrified boy / so the' (shot_72) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='double_bars_wide', glow RGB=[58, 255, 82], radius=310.0, exposure=1.06). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[72]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_76",
+    "name": "DRAW YOUR SWORD / SAVE THEM",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_76"
+    ],
+    "defaultLines": [
+      "DRAW YOUR SWORD",
+      "SAVE THEM"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "DRAW YOUR SWORD",
+          "y": 354,
+          "size": 36,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            225,
+            220
+          ],
+          "tracking": 3,
+          "t_in": 0.0,
+          "word_span": 0.45
+        },
+        {
+          "text": "SAVE THEM",
+          "y": 404,
+          "size": 46,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            178,
+            168
+          ],
+          "tracking": 4,
+          "t_in": 0.4,
+          "word_span": 0.45
+        }
+      ],
+      "glow": [
+        255,
+        76,
+        66
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 285.0,
+      "exposure": 0.98,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'DRAW YOUR SWORD / SAVE THEM' (shot_76) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 76, 66], radius=285.0, exposure=0.98). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[76]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_77",
+    "name": "DO BOTH / I PREFER TO",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "thin_underline",
+      "shot_77"
+    ],
+    "defaultLines": [
+      "DO BOTH",
+      "I PREFER TO"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "DO BOTH",
+          "y": 354,
+          "size": 52,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            210,
+            215
+          ],
+          "tracking": 7,
+          "hollow": true,
+          "stroke_w": 2.2,
+          "t_in": 0.34,
+          "word_span": 0.36
+        },
+        {
+          "text": "I PREFER TO",
+          "y": 404,
+          "size": 26,
+          "font_style": "serif",
+          "rgb": [
+            255,
+            238,
+            238
+          ],
+          "tracking": 3,
+          "t_in": 0.0,
+          "word_span": 0.42
+        }
+      ],
+      "glow": [
+        255,
+        82,
+        95
+      ],
+      "decor": "thin_underline",
+      "phase": "full",
+      "radius": 290.0,
+      "exposure": 1.0,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 2.8,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'DO BOTH / I PREFER TO' (shot_77) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='thin_underline', glow RGB=[255, 82, 95], radius=290.0, exposure=1.0). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[77]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_78",
+    "name": "GIVE ME / \"THE BOX\"",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_78"
+    ],
+    "defaultLines": [
+      "GIVE ME",
+      "\"THE BOX\""
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "GIVE ME",
+          "y": 356,
+          "size": 32,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            245,
+            248,
+            255
+          ],
+          "tracking": 4,
+          "t_in": 0.0,
+          "word_span": 0.35
+        },
+        {
+          "text": "\"THE BOX\"",
+          "y": 400,
+          "size": 44,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "tracking": 5,
+          "t_in": 0.25,
+          "word_span": 0.35
+        }
+      ],
+      "glow": [
+        235,
+        242,
+        255
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 270.0,
+      "exposure": 0.96,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "zoom_push",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'GIVE ME / \"THE BOX\"' (shot_78) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[235, 242, 255], radius=270.0, exposure=0.96). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[78]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_79",
+    "name": "woah (Neon Lime Scanline Cursive)",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "woah_reveal",
+      "none",
+      "shot_79"
+    ],
+    "defaultLines": [
+      "woah"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "woah",
+          "y": 384,
+          "size": 92,
+          "font_style": "brush_script",
+          "rgb": [
+            212,
+            255,
+            85
+          ],
+          "tracking": 2
+        }
+      ],
+      "glow": [
+        175,
+        255,
+        42
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 320.0,
+      "exposure": 1.1,
+      "anim": "woah_reveal",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": true,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'woah (Neon Lime Scanline Cursive)' (shot_79) using continuous per-word blur-fade animation (anim='woah_reveal', decor='none', glow RGB=[175, 255, 42], radius=320.0, exposure=1.1). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[79]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_80",
+    "name": "OH MY GOD / YOURE NOT DEAD / SEPERATED",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_80"
+    ],
+    "defaultLines": [
+      "OH MY GOD",
+      "IM DEAD"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "OH MY GOD",
+          "y": 356,
+          "size": 30,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            225,
+            230
+          ],
+          "tracking": 3,
+          "t_in": 0.0,
+          "t_out": 0.48,
+          "word_span": 0.55
+        },
+        {
+          "text": "IM DEAD",
+          "y": 398,
+          "size": 46,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            138,
+            150
+          ],
+          "tracking": 5,
+          "hollow": true,
+          "stroke_w": 2.0,
+          "t_in": 0.14,
+          "t_out": 0.48,
+          "word_span": 0.45
+        },
+        {
+          "text": "YOURE NOT DEAD",
+          "y": 442,
+          "size": 34,
+          "font_style": "italic_bold",
+          "rgb": [
+            235,
+            244,
+            255
+          ],
+          "tracking": 3,
+          "hollow_words": [
+            1,
+            2
+          ],
+          "t_in": 0.4,
+          "t_out": 0.92,
+          "dim_to": 0.35,
+          "parallax_from_y": 510,
+          "word_span": 0.45
+        },
+        {
+          "text": "YOU JUST BEEN SEPERATED",
+          "y": 356,
+          "size": 28,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            224,
+            178
+          ],
+          "tracking": 2,
+          "t_in": 0.64,
+          "word_span": 0.65
+        },
+        {
+          "text": "FROM YOUR PHYSICAL FORM.",
+          "y": 392,
+          "size": 28,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            185,
+            112
+          ],
+          "tracking": 2,
+          "t_in": 0.78,
+          "word_span": 0.75
+        }
+      ],
+      "glow": [
+        255,
+        132,
+        68
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 285.0,
+      "exposure": 1.0,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'OH MY GOD / YOURE NOT DEAD / SEPERATED' (shot_80) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 132, 68], radius=285.0, exposure=1.0). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[80]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_82",
+    "name": "MY PHYSICAL / WHAT?",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_82"
+    ],
+    "defaultLines": [
+      "YOU JUST BEEN SEPERATED",
+      "FROM YOUR PHYSICAL FORM."
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "YOU JUST BEEN SEPERATED",
+          "y": 362,
+          "size": 27,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            200,
+            140
+          ],
+          "tracking": 2,
+          "opacity": 0.32,
+          "t_in": 0.0,
+          "t_out": 0.42
+        },
+        {
+          "text": "FROM YOUR PHYSICAL FORM.",
+          "y": 398,
+          "size": 27,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            175,
+            105
+          ],
+          "tracking": 2,
+          "opacity": 0.32,
+          "t_in": 0.0,
+          "t_out": 0.42
+        },
+        {
+          "text": "MY PHYSICAL",
+          "y": 358,
+          "size": 34,
+          "font_style": "serif",
+          "rgb": [
+            215,
+            246,
+            255
+          ],
+          "tracking": 3,
+          "t_in": 0.08,
+          "word_span": 0.38
+        },
+        {
+          "text": "WHAT?",
+          "y": 402,
+          "size": 44,
+          "font_style": "serif",
+          "rgb": [
+            130,
+            225,
+            255
+          ],
+          "tracking": 4,
+          "t_in": 0.32,
+          "word_span": 0.3
+        }
+      ],
+      "glow": [
+        60,
+        198,
+        255
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 290.0,
+      "exposure": 1.02,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'MY PHYSICAL / WHAT?' (shot_82) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[60, 198, 255], radius=290.0, exposure=1.02). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[82]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_83",
+    "name": "HOW ARE YOU / DOING THAT?",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_83"
+    ],
+    "defaultLines": [
+      "HOW ARE YOU",
+      "DOING THAT?"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "HOW ARE YOU",
+          "y": 356,
+          "size": 32,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            215,
+            255,
+            175
+          ],
+          "tracking": 3,
+          "t_in": 0.0,
+          "word_span": 0.4
+        },
+        {
+          "text": "DOING THAT?",
+          "y": 400,
+          "size": 42,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            165,
+            255,
+            110
+          ],
+          "tracking": 4,
+          "hollow": true,
+          "stroke_w": 1.9,
+          "t_in": 0.24,
+          "word_span": 0.42
+        }
+      ],
+      "glow": [
+        118,
+        255,
+        68
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 295.0,
+      "exposure": 1.04,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'HOW ARE YOU / DOING THAT?' (shot_83) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[118, 255, 68], radius=295.0, exposure=1.04). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[83]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_84",
+    "name": "DO THAT! / THIS FEELS AMAZING! / TELL ME",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_84"
+    ],
+    "defaultLines": [
+      "YOU SHOULD NOT.",
+      "BE ABLE TO.."
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "YOU SHOULD NOT.",
+          "y": 346,
+          "size": 28,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            245,
+            248,
+            255
+          ],
+          "tracking": 3,
+          "t_in": 0.0,
+          "t_out": 0.42,
+          "word_span": 0.5
+        },
+        {
+          "text": "BE ABLE TO..",
+          "y": 380,
+          "size": 28,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            235,
+            242,
+            255
+          ],
+          "tracking": 3,
+          "t_in": 0.14,
+          "t_out": 0.42,
+          "word_span": 0.48
+        },
+        {
+          "text": "Do that!",
+          "y": 426,
+          "size": 32,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            58,
+            68
+          ],
+          "tracking": 2,
+          "t_in": 0.24,
+          "t_out": 0.46,
+          "word_span": 0.45
+        },
+        {
+          "text": "THIS FEELS",
+          "y": 354,
+          "size": 44,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "tracking": 4,
+          "t_in": 0.4,
+          "t_out": 0.72,
+          "word_span": 0.42
+        },
+        {
+          "text": "AMAZING!",
+          "y": 406,
+          "size": 52,
+          "font_style": "italic_bold",
+          "rgb": [
+            245,
+            248,
+            255
+          ],
+          "tracking": 5,
+          "hollow": true,
+          "stroke_w": 2.1,
+          "t_in": 0.5,
+          "t_out": 0.72,
+          "word_span": 0.35
+        },
+        {
+          "text": "TELL ME ONE THING",
+          "y": 358,
+          "size": 30,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            185,
+            228
+          ],
+          "tracking": 3,
+          "t_in": 0.7,
+          "word_span": 0.55
+        },
+        {
+          "text": "BEFORE YOU GO",
+          "y": 396,
+          "size": 30,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            138,
+            205
+          ],
+          "tracking": 3,
+          "t_in": 0.82,
+          "word_span": 0.55
+        }
+      ],
+      "glow": [
+        255,
+        110,
+        185
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 305.0,
+      "exposure": 1.04,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'DO THAT! / THIS FEELS AMAZING! / TELL ME' (shot_84) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 110, 185], radius=305.0, exposure=1.04). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[84]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_85",
+    "name": "How Did i Die ? / YOU GOT SHOT",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_85"
+    ],
+    "defaultLines": [
+      "How Did i Die ?",
+      "YOU GOT SHOT"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "How Did i Die ?",
+          "y": 378,
+          "size": 40,
+          "font_style": "rounded",
+          "rgb": [
+            255,
+            175,
+            155
+          ],
+          "tracking": 2,
+          "t_in": 0.0,
+          "t_out": 0.5,
+          "word_span": 0.62
+        },
+        {
+          "text": "YOU GOT SHOT",
+          "y": 378,
+          "size": 36,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            250,
+            252,
+            255
+          ],
+          "tracking": 5,
+          "t_in": 0.48,
+          "word_span": 0.48
+        }
+      ],
+      "glow": [
+        255,
+        118,
+        95
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 290.0,
+      "exposure": 1.0,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'How Did i Die ? / YOU GOT SHOT' (shot_85) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 118, 95], radius=290.0, exposure=1.0). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[85]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_86",
+    "name": "WE COULD'VE ESCAPED / BACK FOR SPIDER",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_86"
+    ],
+    "defaultLines": [
+      "WE COULD'VE ESCAPED",
+      "BUT I MADE US GO"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "WE COULD'VE ESCAPED",
+          "y": 378,
+          "size": 32,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            165,
+            255,
+            175
+          ],
+          "tracking": 4,
+          "t_in": 0.0,
+          "t_out": 0.36,
+          "word_span": 0.45
+        },
+        {
+          "text": "BUT I MADE US GO",
+          "y": 356,
+          "size": 28,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            232,
+            155
+          ],
+          "tracking": 3,
+          "t_in": 0.34,
+          "t_out": 0.78,
+          "word_span": 0.45
+        },
+        {
+          "text": "BACK FOR SPIDER",
+          "y": 398,
+          "size": 34,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            255,
+            195,
+            72
+          ],
+          "tracking": 4,
+          "t_in": 0.48,
+          "word_span": 0.45
+        }
+      ],
+      "glow": [
+        255,
+        172,
+        42
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 300.0,
+      "exposure": 1.04,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'WE COULD'VE ESCAPED / BACK FOR SPIDER' (shot_86) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 172, 42], radius=300.0, exposure=1.04). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[86]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_87",
+    "name": "THEN WE'VE TO / GO BACK",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_87"
+    ],
+    "defaultLines": [
+      "THEN WE'VE TO",
+      "GO BACK"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "THEN WE'VE TO",
+          "y": 358,
+          "size": 36,
+          "font_style": "italic_bold",
+          "rgb": [
+            175,
+            234,
+            255
+          ],
+          "tracking": 3,
+          "t_in": 0.0,
+          "word_span": 0.45
+        },
+        {
+          "text": "GO BACK",
+          "y": 400,
+          "size": 36,
+          "font_style": "italic_bold",
+          "rgb": [
+            130,
+            215,
+            255
+          ],
+          "tracking": 4,
+          "t_in": 0.28,
+          "word_span": 0.4
+        }
+      ],
+      "glow": [
+        58,
+        188,
+        255
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 295.0,
+      "exposure": 1.02,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'THEN WE'VE TO / GO BACK' (shot_87) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[58, 188, 255], radius=295.0, exposure=1.02). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[87]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_88",
+    "name": "THAT'S NOT YOUR FAULT / CAUGHT",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_88"
+    ],
+    "defaultLines": [
+      "THAT'S NOT YOUR FAULT",
+      "I GOT US CAUGHT"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "THAT'S NOT YOUR FAULT",
+          "y": 378,
+          "size": 32,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            245,
+            248,
+            255
+          ],
+          "tracking": 4,
+          "t_in": 0.0,
+          "t_out": 0.42,
+          "word_span": 0.55
+        },
+        {
+          "text": "I GOT US CAUGHT",
+          "y": 378,
+          "size": 36,
+          "font_style": "italic_bold",
+          "rgb": [
+            255,
+            155,
+            160
+          ],
+          "tracking": 4,
+          "t_in": 0.4,
+          "word_span": 0.5
+        }
+      ],
+      "glow": [
+        255,
+        78,
+        82
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 285.0,
+      "exposure": 1.0,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'THAT'S NOT YOUR FAULT / CAUGHT' (shot_88) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[255, 78, 82], radius=285.0, exposure=1.0). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[88]['beats'], n_frames=120)"
+  },
+  {
+    "id": "text_pjf_89",
+    "name": "BCS I DISOBEY / THE ORDERS",
+    "category": "Text PJF",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "word_blur_fluid",
+      "none",
+      "shot_89"
+    ],
+    "defaultLines": [
+      "BCS I DISOBEY",
+      "THE ORDERS"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "BCS I DISOBEY",
+          "y": 356,
+          "size": 30,
+          "font_style": "kinetic_grotesque",
+          "rgb": [
+            195,
+            255,
+            195
+          ],
+          "tracking": 4,
+          "t_in": 0.0,
+          "word_span": 0.45
+        },
+        {
+          "text": "THE ORDERS",
+          "y": 400,
+          "size": 44,
+          "font_style": "italic_bold",
+          "rgb": [
+            115,
+            255,
+            128
+          ],
+          "tracking": 5,
+          "t_in": 0.25,
+          "word_span": 0.45
+        }
+      ],
+      "glow": [
+        68,
+        255,
+        90
+      ],
+      "decor": "none",
+      "phase": "full",
+      "radius": 295.0,
+      "exposure": 1.04,
+      "anim": "word_blur_fluid",
+      "green_flash_mid": false,
+      "camera_motion": "none",
+      "rgb_split_px": 0.0,
+      "outline_echo": false,
+      "scanlines": false,
+      "callouts": null,
+      "sparkle_rgb": null
+    },
+    "aiPrompt": "Recreate Owen 50K Text PJF template 'BCS I DISOBEY / THE ORDERS' (shot_89) using continuous per-word blur-fade animation (anim='word_blur_fluid', decor='none', glow RGB=[68, 255, 90], radius=295.0, exposure=1.04). No hard cuts between words; render via engine/html_motion_renderer.py with AE PEDG Deep Glow.",
+    "pythonSnippet": "html_engine.render_beats_sequence(TEXT_PJF_MANIFEST[89]['beats'], n_frames=120)"
+  },
+  {
+    "id": "watermark_41",
+    "name": "OWEN AE | / EDITS",
+    "category": "Watermarks",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "watermark",
+      "typewriter",
+      "deep-glow"
+    ],
+    "defaultLines": [
+      "OWEN AE"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "OWEN AE",
+          "y": 378,
+          "size": 46,
+          "font_style": "futuristic",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "tracking": 5,
+          "cursor": true
+        }
+      ],
+      "glow": [
+        240,
+        246,
+        255
+      ],
+      "radius": 340.0,
+      "exposure": 1.15,
+      "anim": "typewriter",
+      "decor": "none",
+      "phase": "full"
+    },
+    "aiPrompt": "Create Owen 50K watermark template 'OWEN AE | / EDITS' (shot_41) using Game Of Squids futuristic font, animation='typewriter', wide AE PEDG Deep Glow (radius=340.0, exposure=1.15).",
+    "pythonSnippet": "html_engine.render_beats_sequence(WATERMARKS_MANIFEST[41]['beats'], n_frames=120)"
+  },
+  {
+    "id": "watermark_42",
+    "name": "ANIMESH (Wide Deep Glow + Mirror Stretch Hit)",
+    "category": "Watermarks",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "watermark",
+      "per_char_kinetic",
+      "deep-glow"
+    ],
+    "defaultLines": [
+      "ANIMESH"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "ANIMESH",
+          "y": 378,
+          "size": 46,
+          "font_style": "futuristic",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "tracking": 14
+        }
+      ],
+      "glow": [
+        242,
+        248,
+        255
+      ],
+      "radius": 420.0,
+      "exposure": 1.32,
+      "anim": "per_char_kinetic",
+      "decor": "none",
+      "phase": "hold"
+    },
+    "aiPrompt": "Create Owen 50K watermark template 'ANIMESH (Wide Deep Glow + Mirror Stretch Hit)' (shot_42) using Game Of Squids futuristic font, animation='per_char_kinetic', wide AE PEDG Deep Glow (radius=420.0, exposure=1.32).",
+    "pythonSnippet": "html_engine.render_beats_sequence(WATERMARKS_MANIFEST[42]['beats'], n_frames=120)"
+  },
+  {
+    "id": "watermark_43",
+    "name": "ANIMESH (Horizontal Stretch Hit)",
+    "category": "Watermarks",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "watermark",
+      "stretch_hit",
+      "deep-glow"
+    ],
+    "defaultLines": [
+      "ANIMESH"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "ANIMESH",
+          "y": 378,
+          "size": 48,
+          "font_style": "futuristic",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "tracking": 12
+        }
+      ],
+      "glow": [
+        245,
+        249,
+        255
+      ],
+      "radius": 420.0,
+      "exposure": 1.35,
+      "anim": "stretch_hit",
+      "decor": "none",
+      "phase": "full"
+    },
+    "aiPrompt": "Create Owen 50K watermark template 'ANIMESH (Horizontal Stretch Hit)' (shot_43) using Game Of Squids futuristic font, animation='stretch_hit', wide AE PEDG Deep Glow (radius=420.0, exposure=1.35).",
+    "pythonSnippet": "html_engine.render_beats_sequence(WATERMARKS_MANIFEST[43]['beats'], n_frames=120)"
+  },
+  {
+    "id": "watermark_44",
+    "name": "LASER CURSOR (Red/Blue Spark)",
+    "category": "Watermarks",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "watermark",
+      "laser_cursor_only",
+      "deep-glow"
+    ],
+    "defaultLines": [
+      "OWEN AE"
+    ],
+    "spec": {
+      "lines": [],
+      "glow": [
+        255,
+        45,
+        70
+      ],
+      "radius": 210.0,
+      "exposure": 0.98,
+      "anim": "laser_cursor_only",
+      "decor": "none",
+      "phase": "full"
+    },
+    "aiPrompt": "Create Owen 50K watermark template 'LASER CURSOR (Red/Blue Spark)' (shot_44) using Game Of Squids futuristic font, animation='laser_cursor_only', wide AE PEDG Deep Glow (radius=210.0, exposure=0.98).",
+    "pythonSnippet": "html_engine.render_beats_sequence(WATERMARKS_MANIFEST[44]['beats'], n_frames=120)"
+  },
+  {
+    "id": "watermark_45",
+    "name": "COOKED BY OWEN (Laser Wipe)",
+    "category": "Watermarks",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "watermark",
+      "laser_wipe",
+      "deep-glow"
+    ],
+    "defaultLines": [
+      "OWEN"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "OWEN",
+          "y": 378,
+          "size": 52,
+          "font_style": "futuristic",
+          "rgb": [
+            255,
+            195,
+            95
+          ],
+          "tracking": 16,
+          "hollow": true,
+          "stroke_w": 2.2
+        }
+      ],
+      "glow": [
+        255,
+        135,
+        42
+      ],
+      "radius": 270.0,
+      "exposure": 0.96,
+      "anim": "laser_wipe",
+      "decor": "none",
+      "phase": "full"
+    },
+    "aiPrompt": "Create Owen 50K watermark template 'COOKED BY OWEN (Laser Wipe)' (shot_45) using Game Of Squids futuristic font, animation='laser_wipe', wide AE PEDG Deep Glow (radius=270.0, exposure=0.96).",
+    "pythonSnippet": "html_engine.render_beats_sequence(WATERMARKS_MANIFEST[45]['beats'], n_frames=120)"
+  },
+  {
+    "id": "watermark_46",
+    "name": "OWEN AE (Entry Shimmer + Crisp Hold)",
+    "category": "Watermarks",
+    "renderType": "html",
+    "engineFile": "engine/html_motion_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "watermark",
+      "speckle_dissolve",
+      "deep-glow"
+    ],
+    "defaultLines": [
+      "OWEN AE"
+    ],
+    "spec": {
+      "lines": [
+        {
+          "text": "OWEN AE",
+          "y": 378,
+          "size": 50,
+          "font_style": "futuristic",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "tracking": 8
+        }
+      ],
+      "glow": [
+        242,
+        248,
+        255
+      ],
+      "radius": 395.0,
+      "exposure": 1.28,
+      "anim": "speckle_dissolve",
+      "decor": "none",
+      "phase": "hold",
+      "sparkle_rgb": [
+        240,
+        248,
+        255
+      ]
+    },
+    "aiPrompt": "Create Owen 50K watermark template 'OWEN AE (Entry Shimmer + Crisp Hold)' (shot_46) using Game Of Squids futuristic font, animation='speckle_dissolve', wide AE PEDG Deep Glow (radius=395.0, exposure=1.28).",
+    "pythonSnippet": "html_engine.render_beats_sequence(WATERMARKS_MANIFEST[46]['beats'], n_frames=120)"
+  },
+  {
+    "id": "3d_preview_gold",
+    "name": "Golden 3D PREVIEW (Intro Title)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "PREVIEW"
+    ],
+    "spec": {
+      "font": "BalooRegular",
+      "face": "#e8be5a",
+      "rim": "#ffdf88",
+      "glow": "rgba(255,210,100,0.7)",
+      "presetRef": "build_preview_3d_spec",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title 'PREVIEW' using Three.js WebGL (zero Blender) with preset build_preview_3d_spec: dark-obsidian strip-light PMREM environment, lit metallic face (#e8be5a), specular bevel rim (#ffdf88), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(255,210,100,0.7)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # build_preview_3d_spec"
+  },
+  {
+    "id": "3d_red_horror_owen",
+    "name": "Red Horror 3D (OWEN)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "OWEN"
+    ],
+    "spec": {
+      "font": "BenguiatBold",
+      "face": "#72141c",
+      "rim": "#ff2c34",
+      "glow": "rgba(220,28,32,0.85)",
+      "presetRef": "LOOK_CRIMSON (shot 47)",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title 'OWEN' using Three.js WebGL (zero Blender) with preset LOOK_CRIMSON (shot 47): dark-obsidian strip-light PMREM environment, lit metallic face (#72141c), specular bevel rim (#ff2c34), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(220,28,32,0.85)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_CRIMSON (shot 47)"
+  },
+  {
+    "id": "3d_gold_hi",
+    "name": "Gold Brushed 3D (HI..!)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "HI..!"
+    ],
+    "spec": {
+      "font": "BalooRegular",
+      "face": "#b58428",
+      "rim": "#ffcf60",
+      "glow": "rgba(245,175,58,0.85)",
+      "presetRef": "LOOK_GOLD (shot 48)",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title 'HI..!' using Three.js WebGL (zero Blender) with preset LOOK_GOLD (shot 48): dark-obsidian strip-light PMREM environment, lit metallic face (#b58428), specular bevel rim (#ffcf60), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(245,175,58,0.85)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_GOLD (shot 48)"
+  },
+  {
+    "id": "3d_ice",
+    "name": "ICE Frosted Crystal 3D",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "ICE"
+    ],
+    "spec": {
+      "font": "PoppinsBlackItalic",
+      "face": "#8ec0e6",
+      "rim": "#b8f2ff",
+      "glow": "rgba(48,168,245,0.85)",
+      "presetRef": "LOOK_ICE (shot 49)",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title 'ICE' using Three.js WebGL (zero Blender) with preset LOOK_ICE (shot 49): dark-obsidian strip-light PMREM environment, lit metallic face (#8ec0e6), specular bevel rim (#b8f2ff), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(48,168,245,0.85)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_ICE (shot 49)"
+  },
+  {
+    "id": "3d_green_50k",
+    "name": "Emerald Grunge 3D (50K TEXT)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "50K TEXT"
+    ],
+    "spec": {
+      "font": "ButlerExtraBold",
+      "face": "#2a8e36",
+      "rim": "#66ff76",
+      "glow": "rgba(36,208,52,0.85)",
+      "presetRef": "LOOK_GREEN (shot 50)",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title '50K TEXT' using Three.js WebGL (zero Blender) with preset LOOK_GREEN (shot 50): dark-obsidian strip-light PMREM environment, lit metallic face (#2a8e36), specular bevel rim (#66ff76), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(36,208,52,0.85)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_GREEN (shot 50)"
+  },
+  {
+    "id": "3d_fictic",
+    "name": "FicTic Molten 3D (Fictic)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "Fictic"
+    ],
+    "spec": {
+      "font": "PoppinsExtraBoldItalic",
+      "face": "#723a24",
+      "rim": "#ff6822",
+      "glow": "rgba(255,78,22,0.88)",
+      "presetRef": "LOOK_FICTIC (shot 51)",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title 'Fictic' using Three.js WebGL (zero Blender) with preset LOOK_FICTIC (shot 51): dark-obsidian strip-light PMREM environment, lit metallic face (#723a24), specular bevel rim (#ff6822), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(255,78,22,0.88)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_FICTIC (shot 51)"
+  },
+  {
+    "id": "3d_fictic_3dtext",
+    "name": "FicTic Wide Italic (3D TEXT)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "3D TEXT"
+    ],
+    "spec": {
+      "font": "PoppinsBlackItalic",
+      "face": "#723a24",
+      "rim": "#ff6822",
+      "glow": "rgba(255,78,22,0.88)",
+      "presetRef": "LOOK_FICTIC (shot 52)",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title '3D TEXT' using Three.js WebGL (zero Blender) with preset LOOK_FICTIC (shot 52): dark-obsidian strip-light PMREM environment, lit metallic face (#723a24), specular bevel rim (#ff6822), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(255,78,22,0.88)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_FICTIC (shot 52)"
+  },
+  {
+    "id": "3d_vision",
+    "name": "EV Ultimate 3D (VISION)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "VISION"
+    ],
+    "spec": {
+      "font": "BenguiatBold",
+      "face": "#2878a8",
+      "rim": "#88f2ff",
+      "glow": "rgba(38,178,238,0.88)",
+      "presetRef": "LOOK_VISION (shot 54)",
+      "triple": false
+    },
+    "aiPrompt": "Render 3D extruded metallic title 'VISION' using Three.js WebGL (zero Blender) with preset LOOK_VISION (shot 54): dark-obsidian strip-light PMREM environment, lit metallic face (#2878a8), specular bevel rim (#88f2ff), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(38,178,238,0.88)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_VISION (shot 54)"
+  },
+  {
+    "id": "3d_triple_owen",
+    "name": "MAIN 3D (Triple Stacked OWEN)",
+    "category": "3D Text",
+    "renderType": "3d",
+    "engineFile": "engine/three_3d_renderer.py + cloud/showcase_manifest.py",
+    "tags": [
+      "three.js",
+      "webgl",
+      "3d-extrude",
+      "metallic",
+      "zero-blender"
+    ],
+    "defaultLines": [
+      "OWEN"
+    ],
+    "spec": {
+      "font": "ButlerExtraBold",
+      "face": "#72141c",
+      "rim": "#ff2c34",
+      "glow": "rgba(220,28,32,0.85)",
+      "presetRef": "LOOK_CRIMSON triple (shots 55-60)",
+      "triple": true
+    },
+    "aiPrompt": "Render 3D extruded metallic title 'OWEN' using Three.js WebGL (zero Blender) with preset LOOK_CRIMSON triple (shots 55-60): dark-obsidian strip-light PMREM environment, lit metallic face (#72141c), specular bevel rim (#ff2c34), Element 3D Multi-Object per-letter scatter/tumble pop-in, and AE PEDG Deep Glow (rgba(220,28,32,0.85)).",
+    "pythonSnippet": "three_engine.render_card_sequence(spec, frame_count=120)  # LOOK_CRIMSON triple (shots 55-60)"
+  },
+  {
+    "id": "cc_1_clear",
+    "name": "CC 1 \u2014 CLEAR CC + Topaz 1x",
+    "category": "Color Grading",
+    "renderType": "video",
+    "previewUrl": "previews/cc_clear.mp4",
+    "engineFile": "engine/color_topaz.py",
+    "tags": [
+      "color grading",
+      "cc_1_clear"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "cc_1_clear",
+      "engine": "engine/color_topaz.py"
+    },
+    "aiPrompt": "Apply Owen 50K CLEAR CC 3D LUT + Topaz 1x Proteus micro-contrast/sharpening with clean skin highlights.",
+    "pythonSnippet": "cc_engine.apply(frame, preset='cc_1_clear', include_topaz=True)"
+  },
+  {
+    "id": "cc_2_acc2",
+    "name": "CC 2 \u2014 A CC 2 + Topaz 1x",
+    "category": "Color Grading",
+    "renderType": "video",
+    "previewUrl": "previews/cc_acc2.mp4",
+    "engineFile": "engine/color_topaz.py",
+    "tags": [
+      "color grading",
+      "cc_2_acc2"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "cc_2_acc2",
+      "engine": "engine/color_topaz.py"
+    },
+    "aiPrompt": "Apply Owen 50K A CC 2 punchy cinema contrast LUT + subtle highlight halation + Topaz 1x sharpening.",
+    "pythonSnippet": "cc_engine.apply(frame, preset='cc_2_acc2', include_topaz=True)"
+  },
+  {
+    "id": "main_cc_owen",
+    "name": "MAIN CC \u2014 OWEN Main CC + Topaz 1x",
+    "category": "Color Grading",
+    "renderType": "video",
+    "previewUrl": "previews/cc_main_owen.mp4",
+    "engineFile": "engine/color_topaz.py",
+    "tags": [
+      "color grading",
+      "main_cc_owen"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "main_cc_owen",
+      "engine": "engine/color_topaz.py"
+    },
+    "aiPrompt": "Apply Owen 50K MAIN CC golden-warm skin + deep crushed blacks + Topaz 1x micro-contrast.",
+    "pythonSnippet": "cc_engine.apply(frame, preset='main_cc_owen', include_topaz=True)"
+  },
+  {
+    "id": "scall_shake_1",
+    "name": "SCALL SHAKE 1 (Vertical Flash + Skull)",
+    "category": "Shakes & Zooms",
+    "renderType": "video",
+    "previewUrl": "previews/scall_shake_1.mp4",
+    "engineFile": "engine/transforms_shakes.py",
+    "tags": [
+      "shakes & zooms",
+      "scall_shake_1"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "scall_shake_1",
+      "engine": "engine/transforms_shakes.py"
+    },
+    "aiPrompt": "Apply vertical directional blur flash + glossy Apple-style glowing skull overlay with S_BlurMoCurves decay.",
+    "pythonSnippet": "apply_zoom_and_shake(frame, t, dur, shake_style='scall_shake_1', skull_overlay=True)"
+  },
+  {
+    "id": "scall_shake_2",
+    "name": "SCALL SHAKE 2 (Wave-Stripe Glitch + Skull)",
+    "category": "Shakes & Zooms",
+    "renderType": "video",
+    "previewUrl": "previews/scall_shake_2.mp4",
+    "engineFile": "engine/transforms_shakes.py",
+    "tags": [
+      "shakes & zooms",
+      "scall_shake_2"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "scall_shake_2",
+      "engine": "engine/transforms_shakes.py"
+    },
+    "aiPrompt": "Apply horizontal wave-stripe glitch + RGB tear + glossy glowing skull overlay decaying into crisp motion.",
+    "pythonSnippet": "apply_zoom_and_shake(frame, t, dur, shake_style='scall_shake_2', skull_overlay=True)"
+  },
+  {
+    "id": "aggressive_zoom",
+    "name": "SHAKE 1 + AGGRESSIVE ZOOM IN/OUT",
+    "category": "Shakes & Zooms",
+    "renderType": "video",
+    "previewUrl": "previews/aggr_zoom.mp4",
+    "engineFile": "engine/transforms_shakes.py",
+    "tags": [
+      "shakes & zooms",
+      "aggressive_zoom"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "aggressive_zoom",
+      "engine": "engine/transforms_shakes.py"
+    },
+    "aiPrompt": "Apply aggressive S_BlurMoCurves whip zoom with velocity-locked radial motion blur and crisp mid-clip plateau.",
+    "pythonSnippet": "apply_zoom_and_shake(frame, t, dur, zoom_preset='aggressive_zoom_in', shake_style='shake_1')"
+  },
+  {
+    "id": "smooth_zoom",
+    "name": "SHAKE 2 + SMOOTH ZOOM IN/OUT",
+    "category": "Shakes & Zooms",
+    "renderType": "video",
+    "previewUrl": "previews/smooth_zoom.mp4",
+    "engineFile": "engine/transforms_shakes.py",
+    "tags": [
+      "shakes & zooms",
+      "smooth_zoom"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "smooth_zoom",
+      "engine": "engine/transforms_shakes.py"
+    },
+    "aiPrompt": "Apply smooth S_BlurMoCurves zoom + gentle vertical shake_2 impact.",
+    "pythonSnippet": "apply_zoom_and_shake(frame, t, dur, zoom_preset='smooth_zoom_in', shake_style='shake_2')"
+  },
+  {
+    "id": "microwave_zoom",
+    "name": "SHAKE 3 + MICROWAVE ZOOM",
+    "category": "Shakes & Zooms",
+    "renderType": "video",
+    "previewUrl": "previews/micro_zoom.mp4",
+    "engineFile": "engine/transforms_shakes.py",
+    "tags": [
+      "shakes & zooms",
+      "microwave_zoom"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "microwave_zoom",
+      "engine": "engine/transforms_shakes.py"
+    },
+    "aiPrompt": "Apply 3-keyframe microwave zoom-out-then-in curve with S_BlurMoCurves reflect tiling.",
+    "pythonSnippet": "apply_zoom_and_shake(frame, t, dur, zoom_preset='microwave_zoom_out', shake_style='shake_3')"
+  },
+  {
+    "id": "rotate_zoom",
+    "name": "MICROWAVE ROTATE ZOOM + X SLIDE",
+    "category": "Shakes & Zooms",
+    "renderType": "video",
+    "previewUrl": "previews/rot_zoom.mp4",
+    "engineFile": "engine/transforms_shakes.py",
+    "tags": [
+      "shakes & zooms",
+      "rotate_zoom"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "rotate_zoom",
+      "engine": "engine/transforms_shakes.py"
+    },
+    "aiPrompt": "Apply synchronized 8.5-deg rotation + microwave zoom S_BlurMoCurves with seamless reflect borders.",
+    "pythonSnippet": "apply_zoom_and_shake(frame, t, dur, zoom_preset='microwave_rotate_zoom_in', shake_style='shake_2')"
+  },
+  {
+    "id": "twixtor_normal",
+    "name": "NORMAL TWIXTOR (100->40->100%) + RSMB",
+    "category": "Twixtor",
+    "renderType": "video",
+    "previewUrl": "previews/twixtor_norm.mp4",
+    "engineFile": "engine/twixtor_rsmb.py",
+    "tags": [
+      "twixtor",
+      "twixtor_normal"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "twixtor_normal",
+      "engine": "engine/twixtor_rsmb.py"
+    },
+    "aiPrompt": "Apply optical-flow Twixtor slow-mo speed ramp (100% -> 40% -> 100%) with directional RSMB motion blur.",
+    "pythonSnippet": "flow_engine.render_twixtor_clip(frames, out_n, preset_name='normal_twixtor', rsmb_amount=0.85)"
+  },
+  {
+    "id": "twixtor_fast",
+    "name": "FAST TWIXTOR (200->50->200%) + RSMB",
+    "category": "Twixtor",
+    "renderType": "video",
+    "previewUrl": "previews/twixtor_fast.mp4",
+    "engineFile": "engine/twixtor_rsmb.py",
+    "tags": [
+      "twixtor",
+      "twixtor_fast"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "twixtor_fast",
+      "engine": "engine/twixtor_rsmb.py"
+    },
+    "aiPrompt": "Apply fast optical-flow Twixtor ramp (200% -> 50% -> 200%) with heavy directional RSMB blur.",
+    "pythonSnippet": "flow_engine.render_twixtor_clip(frames, out_n, preset_name='fast_twixtor', rsmb_amount=0.85)"
+  },
+  {
+    "id": "twixtor_slow",
+    "name": "SLOW / MICROWAVE TWIXTOR + RSMB",
+    "category": "Twixtor",
+    "renderType": "video",
+    "previewUrl": "previews/twixtor_slow.mp4",
+    "engineFile": "engine/twixtor_rsmb.py",
+    "tags": [
+      "twixtor",
+      "twixtor_slow"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "twixtor_slow",
+      "engine": "engine/twixtor_rsmb.py"
+    },
+    "aiPrompt": "Apply ultra-slow 50% -> 20% -> 50% optical-flow Twixtor interpolation with smooth RSMB shutter blur.",
+    "pythonSnippet": "flow_engine.render_twixtor_clip(frames, out_n, preset_name='slow_twixtor', rsmb_amount=0.85)"
+  },
+  {
+    "id": "tr_red_glitch",
+    "name": "Red Cross Glitch Transition",
+    "category": "Transitions",
+    "renderType": "video",
+    "previewUrl": "previews/tr_red_glitch.mp4",
+    "engineFile": "engine/transitions.py",
+    "tags": [
+      "transitions",
+      "tr_red_glitch"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "tr_red_glitch",
+      "engine": "engine/transitions.py"
+    },
+    "aiPrompt": "Apply crimson silhouette threshold + RGB macro-block glitch + thin white horizontal scanline bar transition.",
+    "pythonSnippet": "render_transition_frame(shot_a, shot_b, p, style='red_cross_glitch')"
+  },
+  {
+    "id": "tr_circle_rays",
+    "name": "SP Circle Rays Shockwave",
+    "category": "Transitions",
+    "renderType": "video",
+    "previewUrl": "previews/tr_circle.mp4",
+    "engineFile": "engine/transitions.py",
+    "tags": [
+      "transitions",
+      "tr_circle_rays"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "tr_circle_rays",
+      "engine": "engine/transitions.py"
+    },
+    "aiPrompt": "Apply expanding glowing circular shockwave ring with refractive pinch and radial corner light rays.",
+    "pythonSnippet": "render_transition_frame(shot_a, shot_b, p, style='circle_rays_tr')"
+  },
+  {
+    "id": "tr_electric_flash",
+    "name": "Electric Flash + CRT Flash Decay",
+    "category": "Transitions",
+    "renderType": "video",
+    "previewUrl": "previews/tr_elec_flash.mp4",
+    "engineFile": "engine/transitions.py",
+    "tags": [
+      "transitions",
+      "tr_electric_flash"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "tr_electric_flash",
+      "engine": "engine/transitions.py"
+    },
+    "aiPrompt": "Apply cyan-white electric glitch arcs + dreamy overexposed CRT bloom decay with RGB split.",
+    "pythonSnippet": "render_transition_frame(shot_a, shot_b, p, style='flash_decay_out')"
+  },
+  {
+    "id": "tr_halftone",
+    "name": "Crimson Halftone Burst Transition",
+    "category": "Transitions",
+    "renderType": "video",
+    "previewUrl": "previews/tr_halftone.mp4",
+    "engineFile": "engine/transitions.py",
+    "tags": [
+      "transitions",
+      "tr_halftone"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "tr_halftone",
+      "engine": "engine/transitions.py"
+    },
+    "aiPrompt": "Apply explosive granular crimson-pink radial halftone dot-matrix zoom burst transition.",
+    "pythonSnippet": "render_transition_frame(shot_a, shot_b, p, style='halftone_burst_tr')"
+  },
+  {
+    "id": "tr_cyan_portal",
+    "name": "Cyan Plasma Portal Transition",
+    "category": "Transitions",
+    "renderType": "video",
+    "previewUrl": "previews/tr_cyan_portal.mp4",
+    "engineFile": "engine/transitions.py",
+    "tags": [
+      "transitions",
+      "tr_cyan_portal"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "tr_cyan_portal",
+      "engine": "engine/transitions.py"
+    },
+    "aiPrompt": "Apply billowing organic fractal cyan plasma cloud expanding full-screen and opening into next shot.",
+    "pythonSnippet": "render_transition_frame(shot_a, shot_b, p, style='cyan_portal_tr')"
+  },
+  {
+    "id": "sword_outro",
+    "name": "SWORD OUTRO (Victorian Damask + Crossed Katanas)",
+    "category": "Sword Outro",
+    "renderType": "video",
+    "previewUrl": "previews/sword_outro.mp4",
+    "engineFile": "engine/outros.py",
+    "tags": [
+      "sword outro",
+      "sword_outro"
+    ],
+    "defaultLines": [],
+    "spec": {
+      "preset": "sword_outro",
+      "engine": "engine/outros.py"
+    },
+    "aiPrompt": "Composite crimson-black Victorian damask background, distressed framed-initial serif typography ([S]ubscribe -> [O]wen editz), and steeply crossed metallic crimson-splatter katanas with white-hot impact flare and 16-deg CCW rotation.",
+    "pythonSnippet": "render_sword_outro_sequence(assets_dir, fonts, frame_count=120, title='Owen editz')"
+  }
+]
